@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.marcod3v3.pasteleria",
+    "sha256_cert_fingerprints": ["CC:08:12:DA:5F:94:54:26:01:ED:6C:DF:D0:77:E3:C9:21:8B:76:41:C7:60:13:07:C6:DC:57:6F:34:6B:AE:23"]
+  }
+}]
