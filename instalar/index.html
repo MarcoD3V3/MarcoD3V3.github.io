@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Instalar Pastelería</title>
+<style>
+  body{margin:0;font:16px/1.45 system-ui,sans-serif;background:#2b5c6e;color:#fff;min-height:100vh;display:flex;align-items:center;justify-content:center}
+  main{max-width:420px;padding:24px 18px;text-align:center}
+  img{width:96px;height:96px;border-radius:22px;box-shadow:0 8px 24px rgba(0,0,0,.3)}
+  h1{font-size:1.5rem;margin:14px 0 4px} p{margin:6px 0;opacity:.92}
+  a.b{display:block;margin:18px 0 10px;padding:16px;border-radius:14px;background:#fff;color:#2b5c6e;font-weight:800;font-size:1.15rem;text-decoration:none}
+  a.s{display:block;padding:12px;border-radius:12px;border:2px solid rgba(255,255,255,.6);color:#fff;font-weight:700;text-decoration:none}
+  ol{text-align:left;background:rgba(0,0,0,.18);border-radius:14px;padding:14px 14px 14px 34px;margin:16px 0}
+  li{margin:6px 0} small{opacity:.75}
+</style></head>
+<body><main>
+  <img src="../pasteleria-celular/icon-192.png" alt="">
+  <h1>Pastelería</h1>
+  <p id="msg">La descarga empieza sola…</p>
+  <a class="b" id="dl" href="https://github.com/MarcoD3V3/pasteleria-celular/releases/latest/download/Pasteleria.apk">⬇ Descargar e instalar</a>
+  <ol>
+    <li>Cuando termine de bajar, toca <b>«Abrir»</b> (o abre <b>Pasteleria.apk</b> en Descargas).</li>
+    <li>Si Android avisa, toca <b>«Configuración»</b> y activa <b>«Permitir de esta fuente»</b>; vuelve atrás.</li>
+    <li>Toca <b>«Instalar»</b>. Listo: la app <b>«Pastelería»</b> queda entre tus apps.</li>
+  </ol>
+  <a class="s" href="../pasteleria-celular/">Ya la tengo → Abrir la app</a>
+  <p><small>Si Play Protect pregunta, toca «Instalar de todas formas»: es tu app, no está en la Play Store.</small></p>
+</main>
+<script>
+  if (/Android/i.test(navigator.userAgent)) setTimeout(function () { location.href = document.getElementById("dl").href; }, 900);
+  else document.getElementById("msg").textContent = "Abre esta página en tu celular Android para instalar la app.";
+</script>
+</body></html>
